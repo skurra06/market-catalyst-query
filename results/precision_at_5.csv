@@ -1,0 +1,4 @@
+method,precision_at_5
+BM25,0.9520000000000001
+Hybrid,0.9840000000000001
+Semantic,1.0

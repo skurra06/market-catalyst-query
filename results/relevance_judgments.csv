@@ -1,0 +1,276 @@
+query_id,query,article_id,relevant
+3,Why did oil prices rise?,13099,1
+13,Corporate earnings and stock prices,33489,1
+18,Artificial intelligence investment,32754,1
+12,Global commodity prices,10983,1
+20,Microsoft AI investment,20832,1
+22,AI impact on employment,35205,1
+24,Competition between AI companies,28384,0
+19,Semiconductor chip demand,14965,1
+24,Competition between AI companies,24599,1
+14,European banking crisis,3932,1
+8,Banking sector financial losses,667,1
+19,Semiconductor chip demand,28339,1
+21,Technology company layoffs,35497,1
+25,Economic impact of artificial intelligence,23300,0
+25,Economic impact of artificial intelligence,35497,1
+14,European banking crisis,11182,1
+19,Semiconductor chip demand,11583,1
+6,Greek government debt,15805,1
+8,Banking sector financial losses,13624,1
+22,AI impact on employment,20395,1
+5,Gold prices and inflation,4836,1
+7,Chinese economic growth,35740,1
+17,NVIDIA earnings,33484,1
+20,Microsoft AI investment,36125,1
+17,NVIDIA earnings,24118,1
+20,Microsoft AI investment,23823,1
+16,AI stocks,25263,1
+4,Monetary policy and inflation,11715,1
+1,European debt crisis,14781,1
+11,Japanese monetary policy,712,1
+2,Federal Reserve interest rates,26795,1
+10,Housing market recovery,17247,1
+3,Why did oil prices rise?,19501,1
+12,Global commodity prices,9541,1
+12,Global commodity prices,10198,1
+7,Chinese economic growth,34742,1
+22,AI impact on employment,20936,1
+22,AI impact on employment,24522,1
+1,European debt crisis,10669,1
+7,Chinese economic growth,37952,1
+5,Gold prices and inflation,7248,1
+12,Global commodity prices,8975,1
+7,Chinese economic growth,34693,1
+3,Why did oil prices rise?,34868,1
+11,Japanese monetary policy,10239,1
+13,Corporate earnings and stock prices,31780,1
+2,Federal Reserve interest rates,4620,1
+24,Competition between AI companies,24789,1
+20,Microsoft AI investment,22588,1
+10,Housing market recovery,18377,1
+8,Banking sector financial losses,15608,1
+18,Artificial intelligence investment,38503,1
+15,Crude oil supply disruptions,1220,1
+2,Federal Reserve interest rates,2107,1
+15,Crude oil supply disruptions,12855,1
+1,European debt crisis,19709,1
+24,Competition between AI companies,23558,1
+25,Economic impact of artificial intelligence,34317,1
+3,Why did oil prices rise?,13365,1
+21,Technology company layoffs,21790,1
+14,European banking crisis,2202,1
+9,US unemployment and economic recovery,4133,1
+4,Monetary policy and inflation,1457,1
+20,Microsoft AI investment,26816,1
+2,Federal Reserve interest rates,11271,1
+16,AI stocks,31146,1
+23,Data center infrastructure spending,37703,1
+7,Chinese economic growth,10746,1
+24,Competition between AI companies,38901,1
+10,Housing market recovery,12927,1
+9,US unemployment and economic recovery,11498,1
+18,Artificial intelligence investment,26377,1
+24,Competition between AI companies,39524,1
+8,Banking sector financial losses,35806,0
+2,Federal Reserve interest rates,19123,1
+12,Global commodity prices,19036,1
+19,Semiconductor chip demand,34287,1
+9,US unemployment and economic recovery,15482,1
+8,Banking sector financial losses,11105,1
+11,Japanese monetary policy,8518,1
+6,Greek government debt,9332,1
+15,Crude oil supply disruptions,14992,1
+19,Semiconductor chip demand,38017,1
+4,Monetary policy and inflation,9223,1
+15,Crude oil supply disruptions,5427,1
+11,Japanese monetary policy,18578,1
+6,Greek government debt,401,1
+9,US unemployment and economic recovery,15168,1
+14,European banking crisis,19606,1
+17,NVIDIA earnings,38438,1
+3,Why did oil prices rise?,5208,1
+24,Competition between AI companies,25792,1
+8,Banking sector financial losses,62,1
+18,Artificial intelligence investment,33247,1
+11,Japanese monetary policy,5650,1
+24,Competition between AI companies,29936,1
+15,Crude oil supply disruptions,19218,1
+19,Semiconductor chip demand,33582,1
+17,NVIDIA earnings,26976,1
+25,Economic impact of artificial intelligence,29993,1
+24,Competition between AI companies,34912,1
+7,Chinese economic growth,1557,1
+25,Economic impact of artificial intelligence,28023,1
+1,European debt crisis,131,1
+8,Banking sector financial losses,15823,1
+11,Japanese monetary policy,8505,1
+14,European banking crisis,3885,1
+14,European banking crisis,10669,1
+9,US unemployment and economic recovery,13923,1
+11,Japanese monetary policy,10799,1
+19,Semiconductor chip demand,20096,1
+17,NVIDIA earnings,34161,1
+21,Technology company layoffs,33659,1
+7,Chinese economic growth,13451,1
+12,Global commodity prices,16217,1
+3,Why did oil prices rise?,13545,1
+21,Technology company layoffs,31293,1
+20,Microsoft AI investment,36214,1
+23,Data center infrastructure spending,22001,1
+12,Global commodity prices,10054,1
+25,Economic impact of artificial intelligence,24861,1
+1,European debt crisis,14444,1
+11,Japanese monetary policy,18132,1
+6,Greek government debt,2880,1
+15,Crude oil supply disruptions,4653,1
+17,NVIDIA earnings,26274,1
+13,Corporate earnings and stock prices,16722,1
+7,Chinese economic growth,6250,1
+16,AI stocks,35057,1
+8,Banking sector financial losses,19540,1
+17,NVIDIA earnings,26522,1
+2,Federal Reserve interest rates,17755,1
+3,Why did oil prices rise?,11941,1
+3,Why did oil prices rise?,8343,1
+23,Data center infrastructure spending,24577,1
+13,Corporate earnings and stock prices,30945,1
+5,Gold prices and inflation,6685,1
+9,US unemployment and economic recovery,14464,1
+16,AI stocks,27169,1
+18,Artificial intelligence investment,21479,1
+4,Monetary policy and inflation,9239,1
+21,Technology company layoffs,22945,1
+17,NVIDIA earnings,20212,1
+13,Corporate earnings and stock prices,18404,1
+3,Why did oil prices rise?,33838,1
+25,Economic impact of artificial intelligence,35554,1
+14,European banking crisis,385,1
+16,AI stocks,26115,1
+1,European debt crisis,15497,1
+22,AI impact on employment,28756,1
+10,Housing market recovery,8933,1
+20,Microsoft AI investment,25814,1
+20,Microsoft AI investment,24293,1
+9,US unemployment and economic recovery,19516,1
+4,Monetary policy and inflation,15454,1
+6,Greek government debt,7283,1
+14,European banking crisis,14121,1
+18,Artificial intelligence investment,23566,1
+22,AI impact on employment,20149,1
+1,European debt crisis,9118,1
+25,Economic impact of artificial intelligence,22920,1
+22,AI impact on employment,31309,1
+3,Why did oil prices rise?,37694,1
+18,Artificial intelligence investment,20548,1
+1,European debt crisis,16112,1
+12,Global commodity prices,12003,1
+3,Why did oil prices rise?,7745,1
+16,AI stocks,21388,0
+15,Crude oil supply disruptions,1417,1
+16,AI stocks,32172,1
+20,Microsoft AI investment,32798,1
+13,Corporate earnings and stock prices,30943,1
+6,Greek government debt,2186,1
+13,Corporate earnings and stock prices,17228,1
+13,Corporate earnings and stock prices,24898,1
+25,Economic impact of artificial intelligence,32521,1
+21,Technology company layoffs,38660,1
+7,Chinese economic growth,6693,1
+22,AI impact on employment,24155,1
+7,Chinese economic growth,19217,1
+5,Gold prices and inflation,19940,1
+18,Artificial intelligence investment,31578,1
+15,Crude oil supply disruptions,16554,1
+4,Monetary policy and inflation,15495,1
+12,Global commodity prices,10361,1
+15,Crude oil supply disruptions,12859,1
+3,Why did oil prices rise?,14393,1
+21,Technology company layoffs,34956,1
+23,Data center infrastructure spending,32230,1
+8,Banking sector financial losses,10270,1
+4,Monetary policy and inflation,17337,1
+18,Artificial intelligence investment,27488,1
+23,Data center infrastructure spending,31895,1
+5,Gold prices and inflation,25043,1
+9,US unemployment and economic recovery,37785,1
+21,Technology company layoffs,25851,1
+23,Data center infrastructure spending,31185,1
+15,Crude oil supply disruptions,9019,1
+4,Monetary policy and inflation,11316,1
+14,European banking crisis,19171,1
+18,Artificial intelligence investment,28701,1
+19,Semiconductor chip demand,20920,1
+1,European debt crisis,9888,1
+10,Housing market recovery,14324,1
+6,Greek government debt,8818,1
+13,Corporate earnings and stock prices,33610,1
+1,European debt crisis,5250,1
+22,AI impact on employment,39184,1
+10,Housing market recovery,7025,1
+5,Gold prices and inflation,20860,1
+15,Crude oil supply disruptions,12137,1
+8,Banking sector financial losses,30579,0
+19,Semiconductor chip demand,34796,1
+3,Why did oil prices rise?,8632,0
+23,Data center infrastructure spending,31068,1
+1,European debt crisis,1154,1
+16,AI stocks,36962,1
+19,Semiconductor chip demand,18188,1
+23,Data center infrastructure spending,23491,1
+11,Japanese monetary policy,37763,1
+9,US unemployment and economic recovery,173,1
+8,Banking sector financial losses,12355,1
+13,Corporate earnings and stock prices,30010,1
+5,Gold prices and inflation,12629,1
+9,US unemployment and economic recovery,10759,1
+1,European debt crisis,1018,1
+2,Federal Reserve interest rates,8628,1
+6,Greek government debt,15052,1
+24,Competition between AI companies,11972,0
+13,Corporate earnings and stock prices,6542,1
+2,Federal Reserve interest rates,19854,1
+16,AI stocks,34738,1
+7,Chinese economic growth,1190,1
+25,Economic impact of artificial intelligence,29936,1
+13,Corporate earnings and stock prices,10516,1
+23,Data center infrastructure spending,30767,1
+21,Technology company layoffs,26305,1
+25,Economic impact of artificial intelligence,32153,1
+6,Greek government debt,6753,1
+6,Greek government debt,16070,1
+10,Housing market recovery,46,1
+5,Gold prices and inflation,9882,1
+23,Data center infrastructure spending,39668,1
+16,AI stocks,28701,1
+23,Data center infrastructure spending,28334,1
+18,Artificial intelligence investment,29936,1
+2,Federal Reserve interest rates,22170,1
+19,Semiconductor chip demand,39906,1
+18,Artificial intelligence investment,34969,1
+20,Microsoft AI investment,27564,1
+16,AI stocks,29936,1
+6,Greek government debt,911,1
+20,Microsoft AI investment,39394,1
+5,Gold prices and inflation,9241,1
+8,Banking sector financial losses,9891,1
+22,AI impact on employment,24156,1
+24,Competition between AI companies,22109,1
+2,Federal Reserve interest rates,6698,1
+15,Crude oil supply disruptions,7495,1
+18,Artificial intelligence investment,31332,1
+24,Competition between AI companies,27637,1
+14,European banking crisis,14444,1
+13,Corporate earnings and stock prices,15856,1
+14,European banking crisis,1612,1
+10,Housing market recovery,7749,1
+8,Banking sector financial losses,10298,1
+20,Microsoft AI investment,22704,1
+12,Global commodity prices,8486,1
+25,Economic impact of artificial intelligence,24155,1
+2,Federal Reserve interest rates,2484,1
+18,Artificial intelligence investment,32987,1
+7,Chinese economic growth,14060,1
+10,Housing market recovery,11458,1
+25,Economic impact of artificial intelligence,24556,1
+10,Housing market recovery,9671,1

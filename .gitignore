@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.pytest_cache/
+*.bak
+*.tmp
+data/
+results/*backup*
+results/relevance_suggestions_v1.csv
+
